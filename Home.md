@@ -1,5 +1,5 @@
 #Welcome to the DCC++ Wiki Homepage#
-ccd
+
  - - - 
 
 ## What is all this DCC and DCC++ stuff? ##
