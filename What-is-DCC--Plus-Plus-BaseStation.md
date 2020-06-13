@@ -15,7 +15,7 @@ The newest version of DCC++ BASE STATION supports:
   * 128-step speed throttling
   * Cab functions F0-F28
   * Activate/de-activate accessory functions using 512 addresses, each with 4 sub-addresses
-      - includes optional functionailty to monitor and store of the direction of any connected turnouts
+      - includes optional functionality to monitor and store of the direction of any connected turnouts
   * Programming on the Main Operations Track
       - write configuration variable bytes
       - set/clear specific configuration variable bits
@@ -31,7 +31,7 @@ When compiled for the [Arduino Mega](https://www.arduino.cc/en/Main/ArduinoBoard
 
 [DCC++ Controller](https://github.com/DccPlusPlus/Controller), available separately under a similar open-source license, is a Java program written using the Processing library and Processing IDE that provides a complete and configurable graphic interface to control model train layouts via the [DCC++ Base Station](https://github.com/DccPlusPlus/BaseStation).
 
-With the exception of a standard 15V power supply that can be purchased in
+With the exception of a standard 15Vdc power supply that can be purchased in
 any electronics store, no additional hardware is required.
 
 Neither [DCC++ Base Station](https://github.com/DccPlusPlus/BaseStation) nor [DCC++ Controller](https://github.com/DccPlusPlus/Controller) use any known proprietary or commercial hardware, software, interfaces, specifications, or methods related to the control of model trains using [NMRA DCC Standards](http://www.nmra.org/index-nmra-standards-and-recommended-practices). Both programs are original, developed by **Gregg E. Berman**, and are not derived from any known commercial, free, or open-source model railroad control packages by any other parties.
