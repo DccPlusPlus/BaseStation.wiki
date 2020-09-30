@@ -1,4 +1,4 @@
-#Welcome to the DCC++ Wiki Homepage#
+# Welcome to the DCC++ Wiki Homepage
 
  - - - 
 
