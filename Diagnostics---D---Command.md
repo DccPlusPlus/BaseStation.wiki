@@ -1,4 +1,4 @@
-##Diagnostics < D > Command##
+## Diagnostics < D > Command
 
 Since its not uncommon for user to have initial problems with configuring the Base Station, I added a new diagnostics **< D >** command to the Base Station code that will help in debugging issues. Here's the steps I would recommend:
 
@@ -8,7 +8,7 @@ Since its not uncommon for user to have initial problems with configuring the Ba
 2. Download and install the most current version of [DCC++ Base Station](https://github.com/DccPlusPlus/BaseStation) (not the latest named release, which is about a week old, but rather the latest version with the new commit Date).  
 3.  Open the Serial Monitor Window in the Arduino IDE and establish communication with the Arduino. You will need to set the serial data rate to 115200 baud. If you see gibberish instead of English, this is probably set  incorrectly.  
 
-###Testing the Arduino and Base Station code###
+### Testing the Arduino and Base Station code
 
 Next, we are going to utilize the built-in on-board LED attached to pin 13 to test the Arduino and Base Station code. This series of tests only works if you are NOT using pin 13 for any sort of output (using it as an input is okay).  
 
@@ -24,7 +24,7 @@ If either of these tests fail, first review the DCCpp_Uno.h file to make sure yo
 If both tests pass, it means the Arduino should be able to correctly enable/disable track power, at least from its perspective.  
 
 
-###Testing the DCC signal###
+### Testing the DCC signal
 
 Now the fun part -- we are going to test the generation of the DCC signal itself.  
 
@@ -40,7 +40,7 @@ Now the fun part -- we are going to test the generation of the DCC signal itself
 If either of these tests fail, first review the DCCpp_Uno.h file to make sure you are indeed testing the right pins and matching DCC_SIGNAL_PIN_MAIN and DCC_SIGNAL_PIN_PROG. If you are and one or both of these pins is not causing the pin-13 LED to blink, then that suggests there is something wrong with the Arduino timers or interrupts. But before drawing that conclusion, run the entire test a few more times to double-check, since the new diagnostic command is...well, new.  
 
 
-###Testing the Motor Shield###
+### Testing the Motor Shield
 
 If first two tests pass, then the Arduino is functioning correctly and it's time to test the Motor Shield.  
 
