@@ -1,6 +1,6 @@
 # Welcome to the DCC++ Wiki Homepage
 
-NOTE: This project can no longer be updated. The DCC++ EX Project has replaced it. Please visit https://dcc-ex.com for more information.
+**NOTE:** This project can no longer be updated. The DCC++ EX Project has replaced it. Please visit https://dcc-ex.com for more information.
 
  - - - 
 
